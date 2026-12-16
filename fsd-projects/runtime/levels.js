@@ -6,7 +6,12 @@ const LEVELS = [
     speed: 2,
     gameObjects: [
       { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
       { type: "enemy", kind: "bug", x: 1600, y: groundY },
+      { type: "enemy", kind: "bug", x: 1600, y: groundY },
+      { type: "enemy", kind: "bug", x: 1600, y: groundY },
+      { type: "powerup", kind: "healthUp", x: 1600, y: groundY - 50 },
       { type: "powerup", kind: "healthUp", x: 1600, y: groundY - 50 },
       {
         type: "platform",

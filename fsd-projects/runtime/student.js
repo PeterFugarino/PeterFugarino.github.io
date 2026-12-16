@@ -28,32 +28,48 @@ create(currentObject)
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
 if(obj.type === "obstacle"){
-make(obstacle)
+make(create.obstacle)
 }
 else if(obj.type === "enemy"){
-make(enemy)
+make(create.enemy)
 }
 else if(obj.type === "powerup"){
-make(powerup)
+make(create.powerup)
 }
 else if(obj.type === "goal"){
-make(goal)
+make(create.goal)
 }
 else if(obj.type === "platform"){
-make(platform)
+make(create.platform)
 }
 }
 
 function filterObjects(type) {
   // TODO 5: Return only the game objects of the specified type
+var filter = []{
+}
+  for (var i = 0; i < filterObjects.length; i++){
+if(filterObjects === gameObjects){
+return filter = filterObjects
+}
+  return filter
+}
+
 }
 
 function moveGameObjects(objectList) {
   // TODO 6: Move all game objects of a single type based on speeds
+for ( var i = 0; i < moveGameObjects.length; i++){
+  var things = moveGameObjects
+Update(speed - speedX)
+}
 }
 
 function handleProjectileCollisions() {
   // TODO 8: Handle collisions between projectiles and enemies
+for(var i = 0; i < gameObjects.length; i++){
+var currentObject = gameObjects[i];
+}
 }
 
 function handleHallebotGenericCollisions() {
