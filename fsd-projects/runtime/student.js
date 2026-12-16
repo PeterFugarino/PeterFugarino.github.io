@@ -18,10 +18,30 @@ if (lampInstance.x + lampInstance.width < 0){
 
 function generateLevel() {
   // TODO 3: Generate the current level's game objects
+for ( var i = 0; i < currentLevel.gameObjects.length; i++){
+  var currentObject = currentLevel.gameObjects[i];
+create(currentObject)
+//console.log(currentObject.type, currentObject.kind)
+}
 }
 
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
+if(obj.type === "obstacle"){
+make(obstacle)
+}
+else if(obj.type === "enemy"){
+make(enemy)
+}
+else if(obj.type === "powerup"){
+make(powerup)
+}
+else if(obj.type === "goal"){
+make(goal)
+}
+else if(obj.type === "platform"){
+make(platform)
+}
 }
 
 function filterObjects(type) {
