@@ -6,6 +6,11 @@
 
 // TODO 1: Create more scenery instances
 const scenery = {
+  factory: {
+    imageUrl: "images/backgrounds/factory.png",
+    loopWidth: 0,
+    instances: [{ x: 0, y: 400, width: 1400, height: 500}],
+  },
   moon: {
     imageUrl: "images/backgrounds/moon.png",
     loopWidth: 0,
